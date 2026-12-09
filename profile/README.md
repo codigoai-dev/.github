@@ -1,14 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/logo-light.svg" width="290" alt="CodigoAi">
-  </picture>
+  <img src="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/header.svg" width="1200" alt="CodigoAi. Ideas. Put to work. Software projects and developer resources.">
 </p>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/engineering.png">
-  <img src="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/engineering.gif" width="960" alt="Useful software. Room to grow. Animated connections between app, core and optional features.">
-</picture>
 
 <h1 align="center">Useful software. Room to grow.</h1>
 <p align="center"><strong>Software projects, interactive tools and reusable developer resources.</strong></p>

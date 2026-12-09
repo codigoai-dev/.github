@@ -1,7 +1,7 @@
 # Profile artwork
 
-The profile uses the owner’s supplied SVG wordmarks, selected for light/dark GitHub appearance, and an original 960 × 300 animated connection diagram. Each GIF is around 42 KB and has a static PNG alternative for reduced motion where the viewer supports the picture source.
+The active header is `assets/header.svg`, supplied by the owner in github-profiles.zip on 9 December 2026. It is a self-contained 1200 × 360 animated SVG using the website branding. The organization README uses an absolute raw GitHub image URL so it resolves on the organization overview.
 
-Edit `tools/render-banner.py` and run it with Python and Pillow to regenerate the GIF and PNG together. Pillow is only an optional artwork-authoring dependency; viewing the README requires no installation. No external badge, statistics or animation service is used. Keep the descriptive image alternatives and the equivalent information in the README text.
+The original SVG is preserved without design changes. Edit it directly if the branding changes. No third-party image service or runtime dependency is used. Keep descriptive alternative text in the README.
 
-Brand SVGs came from the owner’s branding assets. Preserve their identity; update both light and dark variants together.
+The previous `engineering.gif`, `engineering.png`, logo variants and `tools/render-banner.py` are retained as alternate artwork, but are no longer displayed in the profile README.
