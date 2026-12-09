@@ -5,3 +5,5 @@ The active header is `assets/header.svg`, supplied by the owner in github-profil
 The original SVG is preserved without design changes. Edit it directly if the branding changes. No third-party image service or runtime dependency is used. Keep descriptive alternative text in the README.
 
 The previous `engineering.gif`, `engineering.png`, logo variants and `tools/render-banner.py` are retained as alternate artwork, but are no longer displayed in the profile README.
+
+The owner-supplied `assets/stack.svg` technology panel is displayed below the profile introduction. It is preserved from the same ZIP.

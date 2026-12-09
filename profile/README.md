@@ -15,6 +15,10 @@ CodigoAi is built and maintained by [Aileen Suarez](https://github.com/aileensua
 
 The library starts with full-stack starters and visual themes, with reusable components and more projects on the way. The aim stays the same: less repetitive setup, clear ownership, and software that remains manageable as it grows.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/stack.svg" width="1200" alt="Technology stacks and website themes available in the CodigoAi library">
+</p>
+
 ## Choose your starting point
 
 | Explore | What you’ll find |
