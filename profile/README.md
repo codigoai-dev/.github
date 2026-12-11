@@ -23,7 +23,7 @@ The library starts with full-stack starters and visual themes, with reusable com
 
 | Explore | What you’ll find |
 | :--- | :--- |
-| [**Projects →**](https://codigoai.dev/projects) | Working tools and experiments, including [Cai](https://codigoai.dev/projects/cai), a lightweight conversational tool. |
+| [**Projects →**](https://codigoai.dev/projects) | Projects built from the starter foundations, with new demos being prepared. |
 | [**Starter projects →**](https://codigoai.dev/library/stacks) | Different technology stacks with a shared approach to app wiring, core capabilities and optional features. |
 | [**Website themes →**](https://codigoai.dev/library/themes) | HTML, CSS and JavaScript component foundations with responsive navigation, light/dark modes and live previews. |
 | [**Library →**](https://codigoai.dev/library) | The growing collection of reusable developer resources. |
@@ -45,13 +45,40 @@ features/    Adds optional capabilities that depend on core
 
 [Compare the available starters →](https://codigoai.dev/library/stacks)
 
-## A few doors into the source
+## Starter templates
 
-- [**MERN**](https://github.com/codigoai-dev/starter-project-mern) — MongoDB, Express, React and Node.js.
-- [**Angular + ASP.NET Core + Azure SQL**](https://github.com/codigoai-dev/starter-project-angular-dotnet-azure) — Angular components and C# services.
-- [**React + Go + PostgreSQL**](https://github.com/codigoai-dev/starter-project-react-go-postgres) — React with a compact Go backend.
-- [**Comics theme**](https://github.com/codigoai-dev/starter-theme-comics) — bold outlines and playful components.
-- [**Omni**](https://github.com/codigoai-dev/starter-project-omni) — a stack-neutral architecture guide.
+[Compare all free starter templates](https://codigoai.dev/library/stacks). Each is a modular skeleton to build on, not a finished application.
+
+- [Angular + ASP.NET Core + Azure SQL starter template](https://codigoai.dev/library/stacks/angular-dotnet-azure) — [Angular + ASP.NET Core + Azure SQL source](https://github.com/codigoai-dev/starter-project-angular-dotnet-azure).
+- [Angular + ASP.NET Core + SQL Server starter template](https://codigoai.dev/library/stacks/angular-dotnet-sqlserver) — [Angular + ASP.NET Core + SQL Server source](https://github.com/codigoai-dev/starter-project-angular-dotnet-sqlserver).
+- [Angular + Spring Boot + Oracle starter template](https://codigoai.dev/library/stacks/angular-springboot-oracle) — [Angular + Spring Boot + Oracle source](https://github.com/codigoai-dev/starter-project-angular-springboot-oracle).
+- [Angular + Spring Boot + PostgreSQL starter template](https://codigoai.dev/library/stacks/angular-springboot-postgres) — [Angular + Spring Boot + PostgreSQL source](https://github.com/codigoai-dev/starter-project-angular-springboot-postgres).
+- [MEAN stack starter template](https://codigoai.dev/library/stacks/mean) — [MEAN source](https://github.com/codigoai-dev/starter-project-mean).
+- [Django + React + PostgreSQL starter template](https://codigoai.dev/library/stacks/react-django-postgres) — [React + Django + PostgreSQL source](https://github.com/codigoai-dev/starter-project-react-django-postgres).
+- [Go + React + PostgreSQL starter template](https://codigoai.dev/library/stacks/react-go-postgres) — [React + Go + PostgreSQL source](https://github.com/codigoai-dev/starter-project-react-go-postgres).
+- [React + Spring Boot + Oracle starter template](https://codigoai.dev/library/stacks/react-springboot-oracle) — [React + Spring Boot + Oracle source](https://github.com/codigoai-dev/starter-project-react-springboot-oracle).
+- [Fastify + React + PostgreSQL starter template](https://codigoai.dev/library/stacks/pern-fastify) — [PERN + Fastify source](https://github.com/codigoai-dev/starter-project-pern-fastify).
+- [React + ASP.NET Core + Azure SQL starter template](https://codigoai.dev/library/stacks/react-dotnet-azure) — [React + ASP.NET Core + Azure SQL source](https://github.com/codigoai-dev/starter-project-react-dotnet-azure).
+- [React + ASP.NET Core + SQL Server starter template](https://codigoai.dev/library/stacks/react-dotnet-sqlserver) — [React + ASP.NET Core + SQL Server source](https://github.com/codigoai-dev/starter-project-react-dotnet-sqlserver).
+- [React + Spring Boot + PostgreSQL starter template](https://codigoai.dev/library/stacks/react-springboot-postgres) — [React + Spring Boot source](https://github.com/codigoai-dev/starter-project-react-springboot-postgres).
+- [FastAPI + React + PostgreSQL starter template](https://codigoai.dev/library/stacks/react-fastapi-postgres) — [React + FastAPI source](https://github.com/codigoai-dev/starter-project-react-fastapi-postgres).
+- [MERN stack starter template](https://codigoai.dev/library/stacks/mern) — [MERN source](https://github.com/codigoai-dev/starter-project-mern).
+- [PERN stack starter template](https://codigoai.dev/library/stacks/pern) — [PERN source](https://github.com/codigoai-dev/starter-project-pern).
+- [Next.js + PostgreSQL starter template](https://codigoai.dev/library/stacks/nextjs-postgres) — [Next.js + PostgreSQL source](https://github.com/codigoai-dev/starter-project-nextjs-postgres).
+
+**Still choosing a stack?** [Omni: project structure guide for AI coding agents](https://codigoai.dev/library/stacks/omni) — [Omni guide source](https://github.com/codigoai-dev/starter-project-omni). No runtime is included.
+
+## CSS themes and UI kits
+
+[Compare all free website themes](https://codigoai.dev/library/themes), with HTML/CSS/JavaScript components and light and dark modes.
+
+- [Cotton Candy: pastel pink CSS theme & UI kit](https://codigoai.dev/library/themes/cotton-candy) — [Cotton Candy source](https://github.com/codigoai-dev/starter-theme-cotton-candy).
+- [Pixels: pixel art CSS theme & retro UI kit](https://codigoai.dev/library/themes/pixels) — [Pixels source](https://github.com/codigoai-dev/starter-theme-pixels).
+- [Coffee: coffee shop CSS theme & UI kit](https://codigoai.dev/library/themes/coffee) — [Coffee source](https://github.com/codigoai-dev/starter-theme-coffee).
+- [Tarifa: beach-style CSS theme & UI kit](https://codigoai.dev/library/themes/tarifa) — [Tarifa source](https://github.com/codigoai-dev/starter-theme-tarifa).
+- [Comics: comic book CSS theme & UI kit](https://codigoai.dev/library/themes/comics) — [Comics source](https://github.com/codigoai-dev/starter-theme-comics).
+- [Glass: glassmorphism CSS theme & UI kit](https://codigoai.dev/library/themes/glass) — [Glass source](https://github.com/codigoai-dev/starter-theme-glass).
+- [Default: minimal CSS theme & UI kit](https://codigoai.dev/library/themes/default) — [Default source](https://github.com/codigoai-dev/starter-theme-default).
 
 ## How things are built here
 
@@ -63,7 +90,7 @@ features/    Adds optional capabilities that depend on core
 <details>
 <summary><strong>Building with an AI coding agent?</strong></summary>
 
-Start with the chosen repository’s README and AGENTS.md. Explain your product and requirements. Sample pages and layouts are optional references; the goal is a coherent implementation for your needs. Revisit security, access controls, accessibility, responsive behavior and deployment as part of your actual application.
+Start with the chosen repository’s README and AGENTS.md. Explain your product and requirements. The starters define folder ownership; your requirements define the application. Themes are optional visual foundations. Revisit security, access controls, accessibility, responsive behavior and deployment as part of your actual application.
 
 </details>
 
