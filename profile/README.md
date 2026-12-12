@@ -13,7 +13,7 @@
 
 CodigoAi is built and maintained by [Aileen Suarez](https://github.com/aileensuarez). It brings together working projects, experiments and practical foundations you can build on yourself or with a coding agent.
 
-The library starts with full-stack starters and visual themes, with reusable components and more projects on the way. The aim stays the same: less repetitive setup, clear ownership, and software that remains manageable as it grows.
+The library starts with full-stack starter templates and visual themes, with reusable components and more projects on the way. The aim stays the same: less repetitive setup, clear ownership, and software that remains manageable as it grows.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/codigoai-dev/.github/main/assets/stack.svg" width="1200" alt="Technology stacks and website themes available in the CodigoAi library">
@@ -24,7 +24,7 @@ The library starts with full-stack starters and visual themes, with reusable com
 | Explore | What you’ll find |
 | :--- | :--- |
 | [**Projects →**](https://codigoai.dev/projects) | Projects built from the starter foundations, with new demos being prepared. |
-| [**Starter projects →**](https://codigoai.dev/library/stacks) | Different technology stacks with a shared approach to app wiring, core capabilities and optional features. |
+| [**Starter templates →**](https://codigoai.dev/library/stacks) | Free boilerplates across technology stacks, giving your starter project a clear home for app wiring, core capabilities and optional features. |
 | [**Website themes →**](https://codigoai.dev/library/themes) | HTML, CSS and JavaScript component foundations with responsive navigation, light/dark modes and live previews. |
 | [**Library →**](https://codigoai.dev/library) | The growing collection of reusable developer resources. |
 
